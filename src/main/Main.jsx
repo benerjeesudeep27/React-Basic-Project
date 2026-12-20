@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 const images = [
+  "/images/shoes/9.jpg",
   "/images/shoes/1.jpg",
   "/images/shoes/2.jpg",
   "/images/shoes/3.jpg",
