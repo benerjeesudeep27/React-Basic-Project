@@ -5,7 +5,7 @@ import Navigation from "./navigation/Navigation.jsx";
 function App() {
   return (
     <div>
-      <Navigation />/
+      <Navigation />
       <Main />
     </div>
   );
